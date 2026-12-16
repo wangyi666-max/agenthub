@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgentHub — AI Agents · APIs · Tools</title>
+<meta name="description" content="AgentHub: a hub for AI agents, APIs and tools. Coming soon.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    min-height:100vh; display:flex; align-items:center; justify-content:center;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:radial-gradient(1000px 600px at 20% 10%, #1e3a8a 0%, transparent 60%),
+               radial-gradient(900px 500px at 85% 90%, #0e7490 0%, transparent 55%),
+               #0b1020;
+    color:#e8ecf8; padding:24px;
+  }
+  .card { text-align:center; max-width:640px; }
+  .badge {
+    display:inline-block; padding:6px 14px; border:1px solid rgba(148,184,255,.45);
+    border-radius:999px; font-size:13px; letter-spacing:.18em; color:#a9c4ff;
+    margin-bottom:26px; background:rgba(59,130,246,.10);
+  }
+  h1 { font-size:clamp(44px,9vw,76px); font-weight:800; letter-spacing:-.02em; line-height:1.05; }
+  h1 span { background:linear-gradient(90deg,#60a5fa,#22d3ee); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .sub { margin-top:18px; font-size:clamp(16px,3.4vw,20px); color:#b9c4de; line-height:1.7; }
+  .tags { margin-top:30px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  .tags i {
+    font-style:normal; padding:8px 16px; border-radius:10px; font-size:14px;
+    background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); color:#dbe4f7;
+  }
+  .soon { margin-top:38px; font-size:14px; letter-spacing:.32em; color:#7f8db0; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#34d399; margin-right:8px; animation:pulse 1.8s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.25} }
+  footer { margin-top:56px; font-size:13px; color:#5d6a8c; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">AGENTHUB</div>
+    <h1>Agent<span>Hub</span></h1>
+    <p class="sub">AI Agent、API 与工具的聚合站<br>正在搭建中，敬请期待</p>
+    <div class="tags"><i>🤖 AI Agents</i><i>🔌 APIs</i><i>🧰 Tools</i><i>📊 Model Pricing</i></div>
+    <p class="soon"><span class="dot"></span>COMING SOON</p>
+    <footer>agenthub.loc.cc</footer>
+  </main>
+</body>
+</html>
